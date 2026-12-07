@@ -1,3 +1,5 @@
 # Portfolio-Website
 
-This is my personal portfolio website 
+Computer Science Student | Aspiring Software Engineer | AI & Robotics Enthusiast. <br>
+
+Live Link: 
